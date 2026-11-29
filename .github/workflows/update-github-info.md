@@ -19,6 +19,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     title-prefix: "[mona] "
@@ -31,10 +32,11 @@ safe-outputs:
 
 # Update GitHub Info
 
-Read `notes/mona-notes.md` and `site/content/github-info.md`. Fetch both official sources:
+Read `notes/mona-notes.md` and `site/content/github-info.md`. Use web fetch to retrieve all three sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Select only recent, verifiable updates that help developers learn GitHub and fit the page's existing themes. Keep the summaries short and practical, preserve Mona's editorial guidance, and link each item to its original source. Do not invent details or repeat material already covered by the page.
 
