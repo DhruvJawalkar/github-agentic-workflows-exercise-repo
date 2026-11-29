@@ -10,9 +10,8 @@ permissions:
   contents: read
 strict: true
 engine:
-  id: copilot
-  copilot-sdk: true
-  model: gpt-5-mini
+  id: codex
+  model: gpt-6-luna
 tools:
   edit: true
   web-fetch:
